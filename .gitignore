@@ -1,0 +1,7 @@
+# Veri depoya konmaz (Yönerge 3.2)
+OnlineNewsPopularity.csv
+*.zip
+# Defterin indirdiği Weka jar dosyaları ve ara dosyalar
+weka_araclar/
+.ipynb_checkpoints/
+__pycache__/
